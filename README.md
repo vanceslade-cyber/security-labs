@@ -1,4 +1,3 @@
-# security-labs
 # Security Labs
 
 Hands-on cybersecurity labs, detections and write-ups from my transition
